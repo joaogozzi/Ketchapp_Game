@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c74ccccf6a0ee04a956a5322c06a815, type: 3}
+  m_Name: DifficultyConfig
+  m_EditorClassIdentifier: Assembly-CSharp::DifficultyConfig
+  baseKnives: 6
+  knivesEveryNStages: 2
+  maxKnives: 12
+  baseSpeed: 90
+  speedPerStage: 8
+  maxSpeed: 260
+  alternateDirection: 1
+  variationStartStage: 3
+  variationPerStage: 0.15
+  maxVariation: 1
+  obstacleStartStage: 2
+  obstacleEveryNStages: 2
+  maxObstacles: 6
